@@ -151,12 +151,13 @@ body {
   }
 }
 
-.gallery img {
+.gallery img,
+.gallery .title-cell {
   transition: opacity 280ms var(--ease-out-quart);
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .gallery:has(.project:hover) .project:not(:hover) img {
+  .gallery:has(.project:hover) .project:not(:hover) :is(img, .title-cell) {
     opacity: 0.22;
   }
 }
@@ -298,6 +299,7 @@ html[data-leaving] body > :not(nav, script, noscript, .preloader) {
 
   .index-backdrop-layers,
   .gallery img,
+  .gallery .title-cell,
   .story-grid img,
   .story-grid img {
   transition: opacity 280ms var(--ease-out-quart);
