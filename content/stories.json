@@ -1,0 +1,2651 @@
+{
+  "selects": [
+    "exhibition-craft",
+    "exit-hannah-dodd",
+    "exhibition-boucheron",
+    "exhibition-elina",
+    "british-vogue",
+    "behind-the-blinds",
+    "exhibition-stories",
+    "vogue-ukraine-pollen",
+    "atmos",
+    "exhibition-huron",
+    "office-aime-simone",
+    "carl-diner",
+    "cartier",
+    "vogue-india",
+    "madeira"
+  ],
+  "stories": [
+    {
+      "slug": "exhibition-craft",
+      "publication": "Exhibition Magazine",
+      "title": "The Craft Issue",
+      "category": "Cover",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Pablo Estévez & Javier Belloso"
+        },
+        {
+          "role": "Model",
+          "name": "Greta Hofer"
+        },
+        {
+          "role": "Casting",
+          "name": "Monika Domarke"
+        },
+        {
+          "role": "Hair",
+          "name": "Gabriel De Fries"
+        },
+        {
+          "role": "Makeup",
+          "name": "Catalina Sartor"
+        },
+        {
+          "role": "Nails",
+          "name": "Melvyn Renaud"
+        },
+        {
+          "role": "Set design",
+          "name": "Faustine Morisset"
+        }
+      ],
+      "frames": [
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/2641707-800w.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L02-0316-F-BB-2330020-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L04-0645-F-BB-2350015-V2-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L01-0029-F-BB-2290003-V2-EXT-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L02-0293-F-BB-2320032-V3-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L03-0502-F-BB-44010023-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L04-0647-F-BB-2350017-V2-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L06-0851-F-BB-2370033-V2-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L08-1015-F-BB-2670020-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L08-1020-F-BB-2670025-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L09-1110-F-BB-2680019-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L11-1307-F-BB-2630008-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-L11-1317-F-BB-2630018-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-Misc-1427-F-BB-2320001-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Full Size/20250604-Exhibition-Trypophobia-Misc-1456-F-BB-2660032-FS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-L03-0497-F-BB-44010018-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-L03-0508-F-BB-44010029-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-L05-0738-F-BB-2650007-V2-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-L07-0974-D-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-L10-1248-F-BB-44120026-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-Misc-1422-F-BB-2290031-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-Misc-1432-F-BB-2350002-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-Misc-1432-F-BB-2350002-V2-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-Misc-1434-F-BB-2390021-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-Misc-1440-F-BB-2390027-BS.jpg",
+        "Exhibition Magazine Craft Issue Cover/*****FINALS/JPG Big Size/20250604-Exhibition-Trypophobia-Misc-1458-F-BB-2680015-BS.jpg"
+      ],
+      "backdrop": {
+        "wide": 1,
+        "tall": 3
+      }
+    },
+    {
+      "slug": "exit-hannah-dodd",
+      "publication": "Exit Magazine",
+      "title": "Unreality Check",
+      "category": "Cover",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Talent",
+          "name": "Hannah Dodd"
+        }
+      ],
+      "frames": [
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Our first cover for SPRING SUMMER 2026 starring HANNAH DODD wearing CARTIER photographed by GIUS.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd0933_v2_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd0523_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd0690_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd0837_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1066_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1127_v2_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1142_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1161_v2_cover_uncr_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1194_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1204_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1259_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1264_v1_hr.jpg",
+        "Exit Magazine Cover x Hannah Dodd/unreality-check_exit_hannahdodd_hires_2026-03-04_0902 (1)/Exit_HannahDodd_jpgs_hr/Exit_HannahDodd1291_v1_hr.jpg"
+      ],
+      "backdrop": {
+        "wide": 9,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "exhibition-boucheron",
+      "publication": "Exhibition Magazine",
+      "title": "The Room Issue, Boucheron",
+      "category": "Cover",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Pablo Estévez & Javier Belloso"
+        },
+        {
+          "role": "Model",
+          "name": "Ambre Roumeau"
+        },
+        {
+          "role": "Casting",
+          "name": "Barbara Nicoli & Leila Ananna"
+        },
+        {
+          "role": "Hair",
+          "name": "Gor Duryan"
+        },
+        {
+          "role": "Makeup",
+          "name": "Jenneke Croubels"
+        },
+        {
+          "role": "Nails",
+          "name": "Sylvie Vacca"
+        },
+        {
+          "role": "Set design",
+          "name": "Chloé Barriere"
+        }
+      ],
+      "frames": [
+        "Exhibition Room Issue - Boucheron Special Cover/EXP_JPG 7.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-L03-0300-F-PM-7010012-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-L01-0011-F-AP-7040020-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-L02-0118-F-AP-7000020-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-L02-0142-F-AP-7030027-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-L05-0533-F-AP-6990010-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-L05-0539-F-AP-6990016-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-L06-0608-F-AP-7020010-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-L04-0432-F-PM-7050017-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-Still lifes-0781-F-AP-7030006-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-Still lifes-0786-F-AP-7040002-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-Still lifes-0799-F-AP-7050006-M-BS.jpg",
+        "Exhibition Room Issue - Boucheron Special Cover/20260113-Exhibition-Boucheron-Still lifes-0806-F-AP-7050013-M-BS.jpg"
+      ],
+      "backdrop": {
+        "wide": 3,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "exhibition-elina",
+      "publication": "Exhibition Magazine",
+      "title": "The Other Side of the Mirror",
+      "category": "Cover",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Enrique Villaluenga"
+        },
+        {
+          "role": "Co-direction",
+          "name": "Alba Fredenand"
+        },
+        {
+          "role": "Model",
+          "name": "Elina Gunawardena"
+        },
+        {
+          "role": "Casting",
+          "name": "Monika Domarke"
+        },
+        {
+          "role": "Hair",
+          "name": "Joel Phillips"
+        },
+        {
+          "role": "Makeup",
+          "name": "Jenneke Croubels"
+        },
+        {
+          "role": "Set design",
+          "name": "Thibault Muñoz"
+        }
+      ],
+      "films": [
+        "film"
+      ],
+      "frames": [
+        "Exhibition Room Issue - Elina Cover/EXP_JPG 1.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_1 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_2 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_3 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_4 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_6 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_7 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_8 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_9 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_10 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_11 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_12 copie.jpg",
+        "Exhibition Room Issue - Elina Cover/Exmag_N26_Enrique Villaluenga_Manvi Bhatnagar_13_lowres copie.jpg"
+      ],
+      "backdrop": {
+        "wide": 10,
+        "tall": 2
+      }
+    },
+    {
+      "slug": "british-vogue",
+      "publication": "British Vogue",
+      "title": "Divine Diwali",
+      "category": "Editorial",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Vivek Vadoliya"
+        }
+      ],
+      "frames": [
+        "_models.com/British Vogue Divine Diwali/02.jpg",
+        "_models.com/British Vogue Divine Diwali/01.jpg",
+        "_models.com/British Vogue Divine Diwali/03.jpg",
+        "_models.com/British Vogue Divine Diwali/04.jpg",
+        "_models.com/British Vogue Divine Diwali/05.jpg",
+        "_models.com/British Vogue Divine Diwali/06.jpg",
+        "_models.com/British Vogue Divine Diwali/07.jpg",
+        "_models.com/British Vogue Divine Diwali/08.jpg",
+        "_models.com/British Vogue Divine Diwali/09.jpg",
+        "_models.com/British Vogue Divine Diwali/10.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "behind-the-blinds",
+      "publication": "Behind the Blinds",
+      "title": "Julien de Saint Jean",
+      "category": "Cover",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Talent",
+          "name": "Julien de Saint Jean"
+        }
+      ],
+      "frames": [
+        "Behind the blinds Cover x Julien de Saint Jean/563972696_18535871827031662_660357120236770730_n.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN100.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN101.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN103.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN104.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN105.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN106.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN107.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN108.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN109.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN111.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN112.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN113.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN114.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN115.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/JULIEN DE SAINT JEAN116.jpg",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/Screenshot 2025-10-27 at 4.11.20 PM.png",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/Screenshot 2025-10-27 at 4.11.28 PM.png",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/Screenshot 2025-10-27 at 4.11.34 PM.png",
+        "Behind the blinds Cover x Julien de Saint Jean/JULIEN DE SAINT JEAN 2/web/Screenshot 2025-10-27 at 4.11.41 PM.png"
+      ],
+      "backdrop": {
+        "wide": 11,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "exhibition-stories",
+      "publication": "Exhibition Magazine",
+      "title": "Ebisu Stories",
+      "category": "Cover",
+      "year": 2026,
+      "role": "Fashion Director",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Takashi Homma"
+        },
+        {
+          "role": "Model",
+          "name": "Song Ah Woo"
+        },
+        {
+          "role": "Hair",
+          "name": "Masato Tsuchiya"
+        },
+        {
+          "role": "Makeup",
+          "name": "Takenaka Kazuhiro"
+        }
+      ],
+      "frames": [
+        "Exhibition Magazine Stories Issue/cover-n27.png",
+        "Exhibition Magazine Stories Issue/_DSF4002.tif",
+        "Exhibition Magazine Stories Issue/_DSF4019.tif",
+        "Exhibition Magazine Stories Issue/_DSF4030.tif",
+        "Exhibition Magazine Stories Issue/_DSF4044.tif",
+        "Exhibition Magazine Stories Issue/_DSF4105_v2.tif",
+        "Exhibition Magazine Stories Issue/_DSF4115_v2.tif",
+        "Exhibition Magazine Stories Issue/_DSF4130_v2.tif",
+        "Exhibition Magazine Stories Issue/_DSF4143.tif",
+        "Exhibition Magazine Stories Issue/_DSF4167.tif",
+        "Exhibition Magazine Stories Issue/_DSF4200.tif",
+        "Exhibition Magazine Stories Issue/_DSF4204.tif",
+        "Exhibition Magazine Stories Issue/_DSF4234.tif",
+        "Exhibition Magazine Stories Issue/_DSF4241.tif",
+        "Exhibition Magazine Stories Issue/1_004.tif"
+      ],
+      "backdrop": {
+        "wide": 1,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "vogue-ukraine-pollen",
+      "publication": "Vogue Ukraine",
+      "title": "Pollen",
+      "category": "Editorial",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Pablo Estévez & Javier Belloso"
+        },
+        {
+          "role": "Model",
+          "name": "Lauren Theobald"
+        },
+        {
+          "role": "Casting",
+          "name": "Evagria Sergeeva"
+        },
+        {
+          "role": "Hair",
+          "name": "Gor Duryan"
+        },
+        {
+          "role": "Makeup",
+          "name": "Yvane Rocher"
+        },
+        {
+          "role": "Producer",
+          "name": "Olivia Ghalioungui"
+        }
+      ],
+      "frames": [
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L01-0035-F-AP-7990019-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L02-0205-F-AP-7980023-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L03-0313-F-AP-8030007-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L06-0782-F-AP-8070008-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L07-0887-F-AP-8040015-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L05-0641-F-AP-8050024-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L05-0615-F-AP-8000023-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L03-0344-F-AP-8070032-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L06-0775-F-AP-8070001-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L08-0986-F-AP-8120026-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L09-1065-F-AP-7970010-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L10-1141-F-AP-8020006-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L11-1190-F-AP-8020013-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L04-0437-F-AP-8030026-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L04-0491-F-AP-8110032-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L05-0621-F-AP-8000029-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L06-0811-F-AP-8130008-M-MS.jpg",
+        "Vogue Ukraine Beauty \"Pollen\"/20260203-Vogue Ukraine-Beauty-Allergy-L08-0955-F-AP-8040030-M-MS.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 6
+      }
+    },
+    {
+      "slug": "atmos",
+      "publication": "Atmos",
+      "title": "Pollinate",
+      "category": "Editorial",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Pablo Estévez & Javier Belloso"
+        },
+        {
+          "role": "Words",
+          "name": "Christine Ro"
+        },
+        {
+          "role": "Talent",
+          "name": "Padani Kandagama"
+        },
+        {
+          "role": "Hair",
+          "name": "Gor Duryan"
+        },
+        {
+          "role": "Set design",
+          "name": "Pierre-Alexandre Fillaire"
+        },
+        {
+          "role": "Producer",
+          "name": "Olivia Ghalioungui"
+        }
+      ],
+      "frames": [
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L01-0050-F-AP-1690022-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L02-0119-F-BB-1560002-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L02-0169-F-BB-1700012-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L03-0220-F-BB-1650010-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L04-0343-F-BB-1560022-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L05-0399-F-BB-1610025-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L06-0446-F-BB-1550012-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L08-0585-D 1-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L09-0617-F-BB-1620001-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L10-0649-F-BB-1620026-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L12-0844-D-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L13-0898-F-BB-1640030-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-L17-1080-F-BB-1670008-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-STILL LIFES-1177-F-BB-1600020-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-STILL LIFES-1189-F-BB-1600017-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-STILL LIFES-1216-D-FS.jpg",
+        "Atmos/FINALS/JPG Full Size/20250902-Atmos-Pollinate-STILL LIFES-1217-D-FS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-L03-0240-F-BB-1650030-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-L14-0956-D-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-L14-0983-D-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1110-F-BB-1580015-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1130-F-BB-1600005-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1155-F-BB-1600007-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1168-F-BB-1700025-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1175-F-BB-1600018-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1178-F-BB-1610030-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1179-F-BB-1610031-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1187-F-BB-1600015-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1204-F-BB-1700029-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1205-F-BB-1700030-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1230-F-BB-1660022-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1231-F-BB-1660023-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1258-F-BB-1620009-BS.jpg",
+        "Atmos/FINALS/JPG Big Size/20250902-Atmos-Pollinate-STILL LIFES-1274-F-BB-1680004-BS.jpg",
+        "Atmos/FINALS/TIFF Full Size/20250902-Atmos-Pollinate-STILL LIFES-1169-F-BB-1700026-FS.tif"
+      ],
+      "backdrop": {
+        "wide": 5,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "exhibition-huron",
+      "publication": "Exhibition Magazine",
+      "title": "Huron, California",
+      "category": "Editorial",
+      "year": 2026,
+      "role": "Fashion Director",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Rob Tennent"
+        }
+      ],
+      "frames": [
+        "_models.com/Exhibition Magazine Huron California/01.jpg",
+        "_models.com/Exhibition Magazine Huron California/02.jpg",
+        "_models.com/Exhibition Magazine Huron California/03.jpg",
+        "_models.com/Exhibition Magazine Huron California/04.jpg",
+        "_models.com/Exhibition Magazine Huron California/05.jpg",
+        "_models.com/Exhibition Magazine Huron California/06.jpg",
+        "_models.com/Exhibition Magazine Huron California/07.jpg",
+        "_models.com/Exhibition Magazine Huron California/08.jpg",
+        "_models.com/Exhibition Magazine Huron California/09.jpg",
+        "_models.com/Exhibition Magazine Huron California/10.jpg",
+        "_models.com/Exhibition Magazine Huron California/11.jpg",
+        "_models.com/Exhibition Magazine Huron California/12.jpg",
+        "_models.com/Exhibition Magazine Huron California/13.jpg"
+      ],
+      "backdrop": {
+        "wide": 7,
+        "tall": 5
+      }
+    },
+    {
+      "slug": "vogue-ukraine-body",
+      "publication": "Vogue Ukraine",
+      "title": "It’s Getting Hot in Here",
+      "category": "Editorial",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Pablo Estévez & Javier Belloso"
+        },
+        {
+          "role": "Model",
+          "name": "Noor M"
+        },
+        {
+          "role": "Hair",
+          "name": "Cyril Laloue"
+        },
+        {
+          "role": "Makeup",
+          "name": "Jenneke Croubels"
+        },
+        {
+          "role": "Set design",
+          "name": "Chloé Barriere"
+        },
+        {
+          "role": "Lighting",
+          "name": "Miquel Cabello"
+        },
+        {
+          "role": "Producer",
+          "name": "Gabriel Franco"
+        }
+      ],
+      "frames": [
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L10-1290-F-BB-41400018-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L01-0015-F-BB-22690017-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L02-0221-F-BB-22710023-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L03-0334-F-BB-22730019-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L04-0420-F-BB-22740022-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L04-0478-F-BB-41350027-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L05-0560-F-BB-22770023-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L06-0726-F-BB-22780027-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L07-0858-F-BB-2286-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L07-0863-F-BB-22790030-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L07-0880-F-BB-22800020-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L08-1051-F-BB-22760016-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L09-1180-F-BB-22760023-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L10-1247-F-BB-22810018-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L11-1383-F-BB-22820022-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L12-1476-F-BB-22830032-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L03-0353-F-BB-22740003-M-FS.jpg",
+        "Vogue Ukraine \"Body\"/20260419-Vogue Ukraine-The body-L04-0435-F-BB-22750001-M-FS.jpg"
+      ],
+      "backdrop": {
+        "wide": 4,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "office-aime-simone",
+      "publication": "Office Magazine",
+      "title": "Aime Simone",
+      "category": "Editorial",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Talent",
+          "name": "Aime Simone"
+        }
+      ],
+      "frames": [
+        "Office Magazine x Aime Simone/001.jpg",
+        "Office Magazine x Aime Simone/002.jpg",
+        "Office Magazine x Aime Simone/004.jpg",
+        "Office Magazine x Aime Simone/006.jpg",
+        "Office Magazine x Aime Simone/008.jpg",
+        "Office Magazine x Aime Simone/0010.jpg",
+        "Office Magazine x Aime Simone/0014.jpg",
+        "Office Magazine x Aime Simone/0015.jpg",
+        "Office Magazine x Aime Simone/0016.jpg",
+        "Office Magazine x Aime Simone/0018.jpg",
+        "Office Magazine x Aime Simone/0020.jpg",
+        "Office Magazine x Aime Simone/0021.jpg",
+        "Office Magazine x Aime Simone/0023.jpg",
+        "Office Magazine x Aime Simone/0024.jpg",
+        "Office Magazine x Aime Simone/0025.jpg",
+        "Office Magazine x Aime Simone/0027.jpg",
+        "Office Magazine x Aime Simone/0011.jpg",
+        "Office Magazine x Aime Simone/0012.jpg",
+        "Office Magazine x Aime Simone/0013.jpg",
+        "Office Magazine x Aime Simone/0017.jpg",
+        "Office Magazine x Aime Simone/0019.jpg",
+        "Office Magazine x Aime Simone/0022.jpg",
+        "Office Magazine x Aime Simone/0026.jpg",
+        "Office Magazine x Aime Simone/003.jpg",
+        "Office Magazine x Aime Simone/005.jpg",
+        "Office Magazine x Aime Simone/007.jpg",
+        "Office Magazine x Aime Simone/009.jpg"
+      ],
+      "backdrop": {
+        "wide": 4,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "carl-diner",
+      "publication": "Personal work",
+      "title": "Carl Diner",
+      "category": "Personal",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Carl Diner"
+        }
+      ],
+      "frames": [
+        "Personal Project x Carl Diner/003.jpg",
+        "Personal Project x Carl Diner/001.jpg",
+        "Personal Project x Carl Diner/008.jpg",
+        "Personal Project x Carl Diner/011.jpg",
+        "Personal Project x Carl Diner/015.jpg",
+        "Personal Project x Carl Diner/018.jpg",
+        "Personal Project x Carl Diner/021.jpg",
+        "Personal Project x Carl Diner/026.jpg",
+        "Personal Project x Carl Diner/029.jpg",
+        "Personal Project x Carl Diner/047.jpg",
+        "Personal Project x Carl Diner/051.jpg",
+        "Personal Project x Carl Diner/055.jpg",
+        "Personal Project x Carl Diner/058.jpg",
+        "Personal Project x Carl Diner/062.jpg",
+        "Personal Project x Carl Diner/067.jpg",
+        "Personal Project x Carl Diner/071.jpg",
+        "Personal Project x Carl Diner/081.jpg",
+        "Personal Project x Carl Diner/083.jpg",
+        "Personal Project x Carl Diner/087.jpg",
+        "Personal Project x Carl Diner/090.jpg",
+        "Personal Project x Carl Diner/002.jpg",
+        "Personal Project x Carl Diner/004.jpg",
+        "Personal Project x Carl Diner/006.jpg",
+        "Personal Project x Carl Diner/007.jpg",
+        "Personal Project x Carl Diner/009.jpg",
+        "Personal Project x Carl Diner/010.jpg",
+        "Personal Project x Carl Diner/012.jpg",
+        "Personal Project x Carl Diner/013.jpg",
+        "Personal Project x Carl Diner/014.jpg",
+        "Personal Project x Carl Diner/016.jpg",
+        "Personal Project x Carl Diner/017.jpg",
+        "Personal Project x Carl Diner/019.jpg",
+        "Personal Project x Carl Diner/020.jpg",
+        "Personal Project x Carl Diner/022.jpg",
+        "Personal Project x Carl Diner/023.jpg",
+        "Personal Project x Carl Diner/024.jpg",
+        "Personal Project x Carl Diner/025.jpg",
+        "Personal Project x Carl Diner/030.jpg",
+        "Personal Project x Carl Diner/031.jpg",
+        "Personal Project x Carl Diner/032.jpg",
+        "Personal Project x Carl Diner/033.jpg",
+        "Personal Project x Carl Diner/034.jpg",
+        "Personal Project x Carl Diner/035.jpg",
+        "Personal Project x Carl Diner/036.jpg",
+        "Personal Project x Carl Diner/037.jpg",
+        "Personal Project x Carl Diner/038.jpg",
+        "Personal Project x Carl Diner/039.jpg",
+        "Personal Project x Carl Diner/040.jpg",
+        "Personal Project x Carl Diner/041.jpg",
+        "Personal Project x Carl Diner/042.jpg",
+        "Personal Project x Carl Diner/043.jpg",
+        "Personal Project x Carl Diner/045.jpg",
+        "Personal Project x Carl Diner/046.jpg",
+        "Personal Project x Carl Diner/048.jpg",
+        "Personal Project x Carl Diner/049.jpg",
+        "Personal Project x Carl Diner/050.jpg",
+        "Personal Project x Carl Diner/052.jpg",
+        "Personal Project x Carl Diner/053.jpg",
+        "Personal Project x Carl Diner/054.jpg",
+        "Personal Project x Carl Diner/056.jpg",
+        "Personal Project x Carl Diner/057.jpg",
+        "Personal Project x Carl Diner/059.jpg",
+        "Personal Project x Carl Diner/060.jpg",
+        "Personal Project x Carl Diner/061.jpg",
+        "Personal Project x Carl Diner/063.jpg",
+        "Personal Project x Carl Diner/064.jpg",
+        "Personal Project x Carl Diner/065.jpg",
+        "Personal Project x Carl Diner/066.jpg",
+        "Personal Project x Carl Diner/068.jpg",
+        "Personal Project x Carl Diner/070.jpg",
+        "Personal Project x Carl Diner/072.jpg",
+        "Personal Project x Carl Diner/073.jpg",
+        "Personal Project x Carl Diner/074.jpg",
+        "Personal Project x Carl Diner/075.jpg",
+        "Personal Project x Carl Diner/077.jpg",
+        "Personal Project x Carl Diner/078.jpg",
+        "Personal Project x Carl Diner/079.jpg",
+        "Personal Project x Carl Diner/080.jpg",
+        "Personal Project x Carl Diner/084.jpg",
+        "Personal Project x Carl Diner/085.jpg",
+        "Personal Project x Carl Diner/086.jpg",
+        "Personal Project x Carl Diner/088.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "cartier",
+      "publication": "Cartier",
+      "title": "Leather goods and silk",
+      "category": "Commercial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Cartier/CAR_CRL1002697_T3025_V3001_B0002_HJ_ 52.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002293_T3025_V3001_B0002_HJ_ 24.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002265_T3024_V3001_B0002_HJ_ 64.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002323_T3025_V3001_B0002_HJ_ 217.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002673_T3025_V3001_B0002_HJ_ 100.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002702_T3025_V3001_B0002_HJ_ 96.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002717_T3025_V3001_B0002_HJ_ 34.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002769_T3025_V3001_B0002_HJ_ 76.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002769_T3025_V3001_B0002_HJ_ 89.jpg",
+        "**COMMERCIAL/Cartier/IMG_1469.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1480.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1482.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1488.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1490.WEBP",
+        "**COMMERCIAL/Cartier/IMG_1497.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1501.AVIF",
+        "**COMMERCIAL/Cartier/CAR_CRL1002265_T3024_V3001_B0002_HJ_ 45.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002293_T3025_V3001_B0002_HJ_ 103.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002293_T3025_V3001_B0002_HJ_ 92.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002553_T3024_V3001_B0002_HJ_ 41.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002673_T3025_V3001_B0002_HJ_ 141.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002673_T3025_V3001_B0002_HJ_ 79.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002694_T3025_V3001_B0002_HJ_ 55.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002694_T3025_V3001_B0002_HJ_ 69.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002697_T3025_V3001_B0002_HJ_ 135.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002697_T3025_V3001_B0002_HJ_ 63.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002702_T3025_V3001_B0002_HJ_ 10.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002708_T3025_V3001_B0002_HJ_ 113.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002717_T3025_V3001_B0002_HJ_ 87.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002717_T3025_V3001_B0002_HJ_ 96_Non Reco.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002769_T3025_V3001_B0002_HJ_ 121.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002769_T3025_V3001_B0002_HJ_ 85.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002769_T3025_V3001_B0002_HJ_ 92.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002773_T3025_V3001_B0002_HJ_ 24.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002773_T3025_V3001_B0002_HJ_ 53.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002773_T3025_V3001_B0002_HJ_ 64.jpg",
+        "**COMMERCIAL/Cartier/CAR_CRL1002780_T3025_V3001_B0002_HJ_ 163.jpg",
+        "**COMMERCIAL/Cartier/IMG_1470.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1473.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1474.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1477.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1478.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1479.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1481.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1483.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1484.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1485.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1486.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1487.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1489.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1491.JPG",
+        "**COMMERCIAL/Cartier/IMG_1492.JPG",
+        "**COMMERCIAL/Cartier/IMG_1493.JPG",
+        "**COMMERCIAL/Cartier/IMG_1495.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1496.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1498.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1499.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1502.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1503.AVIF",
+        "**COMMERCIAL/Cartier/IMG_1505.AVIF"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 4
+      }
+    },
+    {
+      "slug": "vogue-india",
+      "publication": "Vogue India",
+      "title": "Vogue India",
+      "category": "Editorial",
+      "year": 2023,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Vogue India/_P1A9421.jpg",
+        "Vogue India/_P1A0182.jpg",
+        "Vogue India/_P1A0329.jpg",
+        "Vogue India/_P1A7998.jpg",
+        "Vogue India/_P1A8585.jpg",
+        "Vogue India/_P1A8831.jpg",
+        "Vogue India/_P1A9553.jpg",
+        "Vogue India/_P1A9645 (1).jpg",
+        "Vogue India/_P1A9840.jpg",
+        "Vogue India/_P1A9887.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "madeira",
+      "publication": "Personal work",
+      "title": "Madeira",
+      "category": "Personal",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Tofjan"
+        }
+      ],
+      "frames": [
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_50__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_01__WEB-2.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_02__WEB-2.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_09__WEB-2.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_28__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_29__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_30__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_33__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_43__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_01__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_03__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_04__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_06__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_07__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_11__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_14__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_11__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_12-2__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_31__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_42__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_COMBO_49__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_02__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_05__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_08__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_09__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_10__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_12__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_13__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_15__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_16__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_17__WEB.jpg",
+        "Personal Project ( Madeira by Tofjan )/2507_MADEIRA_18__WEB.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "up-in-the-attic",
+      "publication": "Portrait",
+      "title": "Up in the Attic",
+      "category": "Editorial",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Ellie Louise Coker"
+        }
+      ],
+      "frames": [
+        "_models.com/Up in the attic by Ellie Louise Coker/01.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/02.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/03.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/04.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/05.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/06.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/07.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/08.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/09.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/10.jpg",
+        "_models.com/Up in the attic by Ellie Louise Coker/11.jpg"
+      ],
+      "backdrop": {
+        "wide": 6,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "kanika-fw26",
+      "publication": "Kanika Agarwal",
+      "title": "Fall Winter 2026",
+      "category": "Commercial",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Julien T. Hamon"
+        }
+      ],
+      "frames": [
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo1.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo2.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo4.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo5.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo7.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo8.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo9.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo10.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo11.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo12.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo13.jpg",
+        "**COMMERCIAL/Kanika Agarwal FW26/With Logo_/KanikaAgarwal_FW26Final_Logo6.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 4
+      }
+    },
+    {
+      "slug": "kartik-research-ss27",
+      "publication": "Kartik Research",
+      "title": "Spring Summer 2027",
+      "category": "Commercial",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/KR SS27/fix_tif_converse/_DSF4660.tif",
+        "**COMMERCIAL/KR SS27/fix_tif_converse/_DSF4695.tif",
+        "**COMMERCIAL/KR SS27/fix_tif_converse/_DSF4719.tif",
+        "**COMMERCIAL/KR SS27/fix_tif_converse/_DSF4810.tif",
+        "**COMMERCIAL/KR SS27/fix_tif_converse/_DSF4817.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4276.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4292.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4324.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4335.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4374.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4392.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4409.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4442.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4471.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4530.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4566.tif",
+        "**COMMERCIAL/KR SS27/fix_tif/1_008.tif",
+        "**COMMERCIAL/KR SS27/fix_tif/2_003.tif",
+        "**COMMERCIAL/KR SS27/fix_tif/2_006.tif",
+        "**COMMERCIAL/KR SS27/fix_tif/2_008.tif",
+        "**COMMERCIAL/KR SS27/fix_tif/3_002.tif",
+        "**COMMERCIAL/KR SS27/fix_tif/_DSF4085.tif",
+        "**COMMERCIAL/KR SS27/fix_tif/_DSF4193.tif",
+        "**COMMERCIAL/KR SS27/fix_tif/_DSF4218_v2.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_converse/_DSF4646.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_converse/_DSF4955.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens 2/_DSF4742.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens 2/img020.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4679.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4698.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4726.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4733.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4760.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4766.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4786.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4840.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4847.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4873.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4886.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4918.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/_DSF4936.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/img011.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/img015.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/img022.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_mens/img024.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4261.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4492.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4525.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/_DSF4558.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/img001.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/img990.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/img993.tif",
+        "**COMMERCIAL/KR SS27/wetransfer_kartikresearch_th_fix_tif-zip_2026-08-18_0651/fix_tif_riska 2/img994.tif"
+      ],
+      "backdrop": {
+        "wide": 14,
+        "tall": 5
+      }
+    },
+    {
+      "slug": "lucas-bauer",
+      "publication": "Lucas Bauer",
+      "title": "Jewellery",
+      "category": "Commercial",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L05-0163-F-AP-3280018-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L06-0378-F-AP-3250031-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L01-0001-F-AP-3220001-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L05-0148-F-AP-3280003-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L07-0495-F-AP-3370023-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L07-0513-F-AP-3400011-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L08-0668-F-AP-3370033-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L14-1046-F-AP-3350028-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L14-1050-F-AP-3350032-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L14-1063-F-AP-3450005-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L16-1193-D-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L17-1196-F-AP-3380002-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L17-1238-F-AP-3360003-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L17-1261-F-AP-3190012-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L17-1304-F-AP-3450035-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1381-F-AP-3320017-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1401-F-AP-3390003-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1505-D-M-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L03-0031-F-AP-3390018-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L04-0038-F-AP-3390025-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L05-0181-F-AP-3300001-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L05-0204-F-AP-3300025-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L05-0239-F-AP-3500027-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L06-0418-F-AP-3480033-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L07-0512-F-AP-3400010-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L10-0756-F-AP-3410020-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L11-0801-F-AP-3270012-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L11-0805-F-AP-3270016-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L16-1157-F-AP-3420031-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L16-1171-F-AP-3450025-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1346-F-AP-3320004-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1359-F-AP-3470006-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1374-F-AP-3320009-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1392-F-AP-3320028-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1402-F-AP-3390004-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1407-F-AP-3390009-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Big Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1416-F-AP-3410010-M-BS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-L13-0971-F-AP-3350023-FS.jpg",
+        "**COMMERCIAL/Lucas Bauer/Finals/JPG Full Size/20260717-Lucas Bauer Campaign 2026-POSEIDONIES-Stiil lifes-1445-D-M-FS.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 3
+      }
+    },
+    {
+      "slug": "parisa-wang",
+      "publication": "Parisa Wang",
+      "title": "Campaign",
+      "category": "Commercial",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Parisa Wang/8Y0A6237.jpg",
+        "**COMMERCIAL/Parisa Wang/8Y0A5879.jpg",
+        "**COMMERCIAL/Parisa Wang/8Y0A5957.jpg",
+        "**COMMERCIAL/Parisa Wang/8Y0A5995.jpg",
+        "**COMMERCIAL/Parisa Wang/8Y0A6107.jpg",
+        "**COMMERCIAL/Parisa Wang/8Y0A6123.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0228_02.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0228_09.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0229_09.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0232_03.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0233_10.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0234_08.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0235_04.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_1373_34.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0228_07.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0228_10.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0230_08.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0232_04.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0233_01.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0236_06.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_0236_10.jpg",
+        "**COMMERCIAL/Parisa Wang/260512_AlanaOcano_Paris_1372_13.jpg",
+        "**COMMERCIAL/Parisa Wang/8Y0A5890.jpg",
+        "**COMMERCIAL/Parisa Wang/8Y0A6032.jpg",
+        "**COMMERCIAL/Parisa Wang/8Y0A6312.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "jade-deshayes",
+      "publication": "Personal work",
+      "title": "Clay",
+      "category": "Personal",
+      "year": 2026,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "With",
+          "name": "Jade Deshayes"
+        }
+      ],
+      "frames": [
+        "Personal Project (Jade Deshayes)/Clay1_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay2_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay4_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay5_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay7_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay8_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay9_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay10_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay11_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay12_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay14_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay15_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/Clay16_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/3_4x5Format/Clay13_4x5_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/3_4x5Format/Clay3_4x5_JadeDeshayes.jpg",
+        "Personal Project (Jade Deshayes)/3_4x5Format/Clay6_4x5_JadeDeshayes.jpg"
+      ],
+      "backdrop": {
+        "wide": 9,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "exhibition-skovgaard",
+      "publication": "Exhibition Magazine",
+      "title": "Nicklas Skovgaard",
+      "category": "Editorial",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040530007-Modifier-2.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040540016.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040560003-2.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040570008-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040580005-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040580015-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040590007-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040600011.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040610002.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040610010-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040620009-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040630003-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040630005.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040530007-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040570002-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040580016-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040610011-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040620003-Modifier.jpg",
+        "Exhibition Magazine Digital x Nicklas Skovgaard/03_Edits/250716000040640003.jpg"
+      ],
+      "backdrop": {
+        "wide": 1,
+        "tall": 4
+      }
+    },
+    {
+      "slug": "crash",
+      "publication": "Crash Magazine",
+      "title": "Young Designers",
+      "category": "Editorial",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Antonio Dicorato"
+        },
+        {
+          "role": "Models",
+          "name": "Sherry Shi, Lainey Hearn"
+        },
+        {
+          "role": "Casting",
+          "name": "Timoer Nulens"
+        },
+        {
+          "role": "Hair",
+          "name": "Michael Bui"
+        },
+        {
+          "role": "Makeup",
+          "name": "Isis Moënne"
+        },
+        {
+          "role": "Production",
+          "name": "Error 404"
+        },
+        {
+          "role": "Producer",
+          "name": "Candice Carcaillon"
+        },
+        {
+          "role": "Text",
+          "name": "Amandine Richard"
+        }
+      ],
+      "frames": [
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/CRASH MAGAZINEW5867.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/CRASH MAGAZINEW6125 1.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/crash20250703_16234344.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/crash20250703_16354221.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/crash20250703_19073729.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/crash20250703_19113623.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/crash20250703_19153864.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/crash20250703_19292518.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/crash20250703_19331584.tif",
+        "Crash Magazine/swisstransfer_554c98c1-4de9-44cd-8378-8ecf9fe4b097/crash20250703_19372318.tif"
+      ],
+      "backdrop": {
+        "wide": 5,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "collectible-dry",
+      "publication": "Collectible Dry",
+      "title": "Lux Mentis",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Jonathan Llense"
+        },
+        {
+          "role": "Model",
+          "name": "Thea"
+        },
+        {
+          "role": "Set design",
+          "name": "Claude Néron"
+        },
+        {
+          "role": "Manicure",
+          "name": "Brenda Abrial"
+        }
+      ],
+      "frames": [
+        "Collectible Dry/frames/01.jpeg",
+        "Collectible Dry/frames/02.jpeg",
+        "Collectible Dry/frames/03.jpeg",
+        "Collectible Dry/frames/04.jpeg",
+        "Collectible Dry/frames/05.jpeg",
+        "Collectible Dry/frames/06.jpeg",
+        "Collectible Dry/frames/07.jpeg",
+        "Collectible Dry/frames/08.jpeg",
+        "Collectible Dry/frames/09.jpeg",
+        "Collectible Dry/frames/10.jpeg",
+        "Collectible Dry/frames/11.jpeg",
+        "Collectible Dry/frames/12.jpeg",
+        "Collectible Dry/frames/13.jpeg",
+        "Collectible Dry/frames/14.jpeg",
+        "Collectible Dry/frames/15.jpeg",
+        "Collectible Dry/frames/16.jpeg",
+        "Collectible Dry/frames/17.jpeg",
+        "Collectible Dry/frames/18.jpeg",
+        "Collectible Dry/frames/19.jpeg"
+      ],
+      "backdrop": {
+        "wide": 11,
+        "tall": 4
+      }
+    },
+    {
+      "slug": "something-curated",
+      "publication": "Something Curated",
+      "title": "Gestures, Gazes",
+      "category": "Editorial",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/1.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/1st single.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/2.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/3.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/4.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/5.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/6.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/7.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/8.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/9.jpg",
+        "Something Curated/TransferNow-Duos JPGS sRGB-2/10.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "gosia",
+      "publication": "Personal work",
+      "title": "Gosia",
+      "category": "Personal",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Personal Project (Gosia)/6S3A3975_eye.jpg",
+        "Personal Project (Gosia)/6S3A4196_eye.jpg",
+        "Personal Project (Gosia)/6S3A4275_eye.jpg",
+        "Personal Project (Gosia)/6S3A4490_eye.jpg",
+        "Personal Project (Gosia)/6S3A4524.jpg",
+        "Personal Project (Gosia)/6S3A4550.jpg",
+        "Personal Project (Gosia)/6S3A4611.jpg",
+        "Personal Project (Gosia)/6S3A4643_eye.jpg",
+        "Personal Project (Gosia)/6S3A4829_eye.jpg",
+        "Personal Project (Gosia)/6S3A4867.jpg",
+        "Personal Project (Gosia)/6S3A4911_eye.jpg",
+        "Personal Project (Gosia)/6S3A4100_eye.jpg"
+      ],
+      "backdrop": {
+        "wide": 8,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "foppola",
+      "publication": "Foppola",
+      "title": "Campaign",
+      "category": "Commercial",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Foppola/26421-2-scan-32-FS.jpg",
+        "**COMMERCIAL/Foppola/26421-1-scan-7-FS.jpg",
+        "**COMMERCIAL/Foppola/26421-3-scan-9-FS.jpg",
+        "**COMMERCIAL/Foppola/26421-5-scan-1-FS.jpg",
+        "**COMMERCIAL/Foppola/26421-6-scan-5-FS.jpg",
+        "**COMMERCIAL/Foppola/20250710-Harpers Bazaar Italy-Jewelry-L17-1823-D-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-5447-M-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-5773-M-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-5861-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-6119-M-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-6147-M-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-6269-M-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-6460-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-6656-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-5179-M-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-6191-M-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-6281-FS.jpg",
+        "**COMMERCIAL/Foppola/20250725-Foppola AW25-6320-FS.jpg",
+        "**COMMERCIAL/Foppola/26421-1-scan-11-FS.jpg",
+        "**COMMERCIAL/Foppola/26421-4-scan-1-FS.jpg"
+      ],
+      "backdrop": {
+        "wide": 3,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "kartik-research-fw25",
+      "publication": "Kartik Research",
+      "title": "Fall Winter 2025",
+      "category": "Commercial",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Kartik Research FW25/0X7A2129.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A1963.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2097.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2175.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2319.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2419.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2427.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2671.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2748.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2774.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2908.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2956.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A3015.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A1989.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2218.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2034.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2146.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2385.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2535.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2547.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2575.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2603.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2715.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2829.jpg",
+        "**COMMERCIAL/Kartik Research FW25/0X7A2934.jpg"
+      ],
+      "backdrop": {
+        "wide": 10,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "ugg",
+      "publication": "UGG",
+      "title": "Campaign",
+      "category": "Commercial",
+      "year": 2025,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/UGG/FULL FRAME/UGG — CARTE BLANCHE-896.jpg",
+        "**COMMERCIAL/UGG/FULL FRAME/UGG — CARTE BLANCHE-711.jpg",
+        "**COMMERCIAL/UGG/FULL FRAME/UGG — CARTE BLANCHE-1000_VSCO.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "fy-sami",
+      "publication": "Fucking Young!",
+      "title": "Heartbreaker",
+      "category": "Editorial",
+      "year": 2024,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Olivia Ghalioungui"
+        },
+        {
+          "role": "Talent",
+          "name": "Sami Outalbali"
+        },
+        {
+          "role": "Makeup",
+          "name": "Isis Moënne-Loccoz"
+        },
+        {
+          "role": "Hair",
+          "name": "Sachi Yamashita"
+        },
+        {
+          "role": "Casting",
+          "name": "Ikki Casting"
+        }
+      ],
+      "frames": [
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-1.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-2.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-3.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-4.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-5.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-6 copy.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-7.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-8.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-9.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-12.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-13.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-15.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-16.JPG",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-17.jpg",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-10.png",
+        "Fucking Young x Sami Outalbali/HR Images/Sami Outalbali-11.JPG"
+      ],
+      "backdrop": {
+        "wide": 9,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "exhibition-delhi-faces",
+      "publication": "Exhibition Magazine",
+      "title": "Delhi Faces",
+      "category": "Editorial",
+      "year": 2024,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0070.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0273.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0541.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0442.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_8938.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0307.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0731.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0784.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0834.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9073.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9300.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9480.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9635.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9694.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9966.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0122.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0079.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0133.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0147.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0375.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0398.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0423.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0480.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0574.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_0814.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_4663.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_4668.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9008.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9115.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9189.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9363.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9431.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9545.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9652 copy.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9682.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9732.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9831.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9878.jpg",
+        "Exhibition Magazine Digital \"Delhi Faces\"/DSC_9913.jpg"
+      ],
+      "backdrop": {
+        "wide": 2,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "exhibition-canovas",
+      "publication": "Exhibition Magazine",
+      "title": "Paula Canovas del Vas",
+      "category": "Editorial",
+      "year": 2024,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Exhibition Magazine Digital x Paula Canovas del Vas/003.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/005.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/006.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/009.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/0011.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/0012.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/0014.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/Option C.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/0010.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/002.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/004.jpg",
+        "Exhibition Magazine Digital x Paula Canovas del Vas/007.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "exhibition-urtekat",
+      "publication": "Exhibition Magazine",
+      "title": "Urtekat",
+      "category": "Editorial",
+      "year": 2024,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Exhibition Magazine Digital x Urtekat/EXHIBITION MAG 1ST SELECTION-7.jpg",
+        "Exhibition Magazine Digital x Urtekat/EXHIBITION MAG 1ST SELECTION-13.jpg",
+        "Exhibition Magazine Digital x Urtekat/EXHIBITION MAG 1ST SELECTION-50.jpg",
+        "Exhibition Magazine Digital x Urtekat/EXHIBITION MAG 1ST SELECTION-60.jpg",
+        "Exhibition Magazine Digital x Urtekat/EXHIBITION MAG 1ST SELECTION-75.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION-17.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION-19.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION-25.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION-28.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION-77.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION-87.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION-93.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION.jpg",
+        "Exhibition Magazine Digital x Urtekat/EXHIBITION MAG 1ST SELECTION-34.jpg",
+        "Exhibition Magazine Digital x Urtekat/EXHIBITION MAG 1ST SELECTION-69.jpg",
+        "Exhibition Magazine Digital x Urtekat/EXHIBITION MAG 1ST SELECTION-85.jpg",
+        "Exhibition Magazine Digital x Urtekat/MB SELECTION/EXHIBITION MAG 1ST SELECTION-88.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "fy-summer-says",
+      "publication": "Fucking Young!",
+      "title": "Summer Says",
+      "category": "Editorial",
+      "year": 2023,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Olivia Ghalioungui"
+        }
+      ],
+      "frames": [
+        "Fucking Young \"Summer Says\"/3.jpg",
+        "Fucking Young \"Summer Says\"/4.jpg",
+        "Fucking Young \"Summer Says\"/5.jpg",
+        "Fucking Young \"Summer Says\"/8.jpg",
+        "Fucking Young \"Summer Says\"/10.jpg",
+        "Fucking Young \"Summer Says\"/12.jpg",
+        "Fucking Young \"Summer Says\"/15.jpg",
+        "Fucking Young \"Summer Says\"/16.jpg",
+        "Fucking Young \"Summer Says\"/18.jpg",
+        "Fucking Young \"Summer Says\"/19.jpg",
+        "Fucking Young \"Summer Says\"/22.jpg",
+        "Fucking Young \"Summer Says\"/23.jpg"
+      ],
+      "backdrop": {
+        "wide": 5,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "marie-claire-argentina",
+      "publication": "Marie Claire Argentina",
+      "title": "El poder de la moda",
+      "category": "Cover",
+      "year": 2023,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Marie Claire Argentina/Photo 08-06-2023 2 58 08 PM.jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (1).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (2).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (3).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (4).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (5).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (6).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (7).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (8).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (9).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM (10).jpg",
+        "Marie Claire Argentina/Photo 07-06-2023 6 07 46 AM.jpg"
+      ],
+      "backdrop": {
+        "wide": 1,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "exhibition-gomez",
+      "publication": "Exhibition Magazine",
+      "title": "German Gomez",
+      "category": "Editorial",
+      "year": 2023,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Exhibition Magazine Digital (German Gomez)/000004460015.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004500006.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004510001.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004510002.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004430015.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004510010.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004520012.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004540015.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004550002.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000004550016.JPG",
+        "Exhibition Magazine Digital (German Gomez)/000009820010.JPG"
+      ],
+      "backdrop": {
+        "wide": 1,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "exhibition-ruime",
+      "publication": "Exhibition Magazine",
+      "title": "RUI",
+      "category": "Editorial",
+      "year": 2023,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Exhibition Magazine Digital x RUI.ME/_DSC8107276.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8283275.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8316290.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8466286.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8521274.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8644282-2.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8696287.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8739273.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8765271.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8810296+.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8822301.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8898302.jpg",
+        "Exhibition Magazine Digital x RUI.ME/_DSC8927303.jpg"
+      ],
+      "backdrop": {
+        "wide": 2,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "rescha-anu-kumar",
+      "publication": "Rescha",
+      "title": "Delhi",
+      "category": "Commercial",
+      "year": 2023,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Anu Kumar"
+        }
+      ],
+      "frames": [
+        "**COMMERCIAL/Rescha by Anu Kumar/img704.jpg",
+        "**COMMERCIAL/Rescha by Anu Kumar/img694.jpg",
+        "**COMMERCIAL/Rescha by Anu Kumar/img783.jpg",
+        "**COMMERCIAL/Rescha by Anu Kumar/img787.jpg",
+        "**COMMERCIAL/Rescha by Anu Kumar/img795.jpg",
+        "**COMMERCIAL/Rescha by Anu Kumar/img802.jpg",
+        "**COMMERCIAL/Rescha by Anu Kumar/img830.jpg",
+        "**COMMERCIAL/Rescha by Anu Kumar/img841.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "exhibition-dicorato",
+      "publication": "Exhibition Magazine",
+      "title": "Antonio Dicorato",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Exhibition Magazine Digital ( Antonio Dicorato )/2104320-800w.jpg",
+        "Exhibition Magazine Digital ( Antonio Dicorato )/2104322-800w.jpg",
+        "Exhibition Magazine Digital ( Antonio Dicorato )/2104326-800w.jpg",
+        "Exhibition Magazine Digital ( Antonio Dicorato )/2104327-800w.jpg",
+        "Exhibition Magazine Digital ( Antonio Dicorato )/2104328-800w.jpg",
+        "Exhibition Magazine Digital ( Antonio Dicorato )/2104329-800w.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "img-models",
+      "publication": "IMG Models",
+      "title": "Portraits",
+      "category": "Editorial",
+      "year": 2022,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Olivia Ghalioungui"
+        }
+      ],
+      "frames": [
+        "IMG Models/Awet JPGS/_Y3A1447.jpg",
+        "IMG Models/Awet JPGS/_Y3A1527.jpg",
+        "IMG Models/Karmen JPGS/_Y3A1711.jpg",
+        "IMG Models/Karmen JPGS/_Y3A1787.jpg",
+        "IMG Models/Karmen JPGS/_Y3A1805.jpg",
+        "IMG Models/Olivia JPGS/_Y3A1285.jpg",
+        "IMG Models/Olivia JPGS/_Y3A1330.jpg",
+        "IMG Models/Peris JPGS/_Y3A1585.jpg"
+      ],
+      "backdrop": {
+        "wide": 5,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "visore-disconnect",
+      "publication": "Visore",
+      "title": "Disconnect",
+      "category": "Editorial",
+      "year": 2022,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Pierre-Emmanuel Testard"
+        }
+      ],
+      "frames": [
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_01.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_02.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_03.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_04.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_06.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_07.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_08.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_09.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_10.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_11.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_13.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_15.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_17.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_18.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_20.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_21.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VISORE_HD_12.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VX - DISCONNECTION 08.jpg",
+        "Visore/Disconnect for Visore by Pierre-Emmanuel Testard/VX - DISCONNECTION 09.jpg"
+      ],
+      "backdrop": {
+        "wide": 4,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "visore-love-boulevard",
+      "publication": "Visore",
+      "title": "Love Boulevard",
+      "category": "Editorial",
+      "year": 2022,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elie Benistant"
+        }
+      ],
+      "frames": [
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 2.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 1.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 3.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 5.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 6.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 7.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 8.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 9.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 11.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 12.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 15.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 16.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 17.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 18.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 19.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 10.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 14.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/LOVE BOULEVARD VX- 4.jpg",
+        "Visore/Love Boulevard for Visore by Elie Benistant/Screenshot 2023-04-26 at 9.15.09 PM.png"
+      ],
+      "backdrop": {
+        "wide": 4,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "visore-takes-two",
+      "publication": "Visore",
+      "title": "Takes Two",
+      "category": "Editorial",
+      "year": 2022,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Olivia Ghalioungui"
+        }
+      ],
+      "frames": [
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-005.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-001.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-002.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-003.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-004.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-006.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-007.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-008.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-009.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-010.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-011.jpg",
+        "Visore/Takes Two for Visore by Olivia Ghalioungui/VISORE-X-TAKES-TWO-LOOK-012.jpg"
+      ],
+      "backdrop": {
+        "wide": 7,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "hyeres",
+      "publication": "Festival d’Hyères",
+      "title": "37th edition",
+      "category": "Commercial",
+      "year": 2022,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Hyères Festival 37/accessoires-louise-lei-wang-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-adele-dentaletche-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-berenice-noel-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-joshua-cannone-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-justine-gevas-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-lee-le-prunennec-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-lisa-van-wersch-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-lola-mossino-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-melissa-cafe-photos-leo-doriano-1600x.jpg",
+        "**COMMERCIAL/Hyères Festival 37/accessoires-scylia-chevaux-photos-leo-doriano-1600x.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "tant-davenir",
+      "publication": "Tant d’Avenir",
+      "title": "Antiparos",
+      "category": "Commercial",
+      "year": 2022,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Olivia Ghalioungui"
+        }
+      ],
+      "frames": [
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820019.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820012.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820014.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820020.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820024.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820030.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820034.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820035.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820036.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820023-2.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820016.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820027.jpg",
+        "**COMMERCIAL/Tant D'avenir in Antiparos by Olivia Ghalioungui/000002820031.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "foudre",
+      "publication": "Foudre",
+      "title": "Beauté",
+      "category": "Editorial",
+      "year": 2021,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Olivia Ghalioungui"
+        }
+      ],
+      "frames": [
+        "Foudre Beauté/_Y3A3935.jpg",
+        "Foudre Beauté/_Y3A3662.jpg",
+        "Foudre Beauté/_Y3A3675.jpg",
+        "Foudre Beauté/_Y3A3751.jpg",
+        "Foudre Beauté/_Y3A3828.jpg",
+        "Foudre Beauté/_Y3A3900.jpg",
+        "Foudre Beauté/_Y3A3924.jpg",
+        "Foudre Beauté/_Y3A3968.jpg",
+        "Foudre Beauté/_Y3A4005.jpg",
+        "Foudre Beauté/_Y3A4027.jpg",
+        "Foudre Beauté/_Y3A3633.jpg"
+      ],
+      "backdrop": {
+        "wide": 7,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "duel",
+      "publication": "Duel Magazine",
+      "title": "Alter Ego",
+      "category": "Editorial",
+      "year": 2021,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Duel Magazine/DUEL Selects/ALTER EGO.jpg",
+        "Duel Magazine/DUEL Selects/ALTER EGO2.jpg",
+        "Duel Magazine/DUEL Selects/ALTER EGO3.jpg",
+        "Duel Magazine/DUEL Selects/ALTER EGO4.jpg",
+        "Duel Magazine/DUEL Selects/ALTER EGO5.jpg",
+        "Duel Magazine/DUEL Selects/ALTER EGO6.jpg",
+        "Duel Magazine/DUEL Selects/C1.jpg",
+        "Duel Magazine/DUEL Selects/C3.jpg",
+        "Duel Magazine/DUEL Selects/C7-2.jpg"
+      ],
+      "backdrop": {
+        "wide": 1,
+        "tall": 7
+      }
+    },
+    {
+      "slug": "reverie",
+      "publication": "Reverie Page",
+      "title": "Reverie",
+      "category": "Editorial",
+      "year": 2021,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Olivia Ghalioungui"
+        }
+      ],
+      "frames": [
+        "Reverie Page Magazine/_Y3A0960.jpg",
+        "Reverie Page Magazine/_Y3A1023.jpg",
+        "Reverie Page Magazine/_Y3A1065.jpg",
+        "Reverie Page Magazine/L1060097.jpg",
+        "Reverie Page Magazine/L1060105.jpg",
+        "Reverie Page Magazine/L1060113.jpg",
+        "Reverie Page Magazine/L1060127.jpg",
+        "Reverie Page Magazine/L1060161.jpg",
+        "Reverie Page Magazine/L1060178.jpg",
+        "Reverie Page Magazine/L1060191.jpg",
+        "Reverie Page Magazine/L1060206.jpg",
+        "Reverie Page Magazine/L1060218.jpg",
+        "Reverie Page Magazine/L1060244.jpg",
+        "Reverie Page Magazine/L1060198.jpg",
+        "Reverie Page Magazine/L1060227.jpg",
+        "Reverie Page Magazine/_Y3A0991.jpg"
+      ],
+      "backdrop": {
+        "wide": 13,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "wow",
+      "publication": "The Wow Magazine",
+      "title": "I Found My Own",
+      "category": "Editorial",
+      "year": 2021,
+      "role": "Creative direction and styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Nicu Pisari"
+        },
+        {
+          "role": "Model",
+          "name": "Mira Gouled"
+        },
+        {
+          "role": "Hair and makeup",
+          "name": "Katiuscia Pezzullo"
+        }
+      ],
+      "frames": [
+        "Wow Magazine by Nicu Pisari/Finals/IMG 8.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 1.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 3.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 13.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 17.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 21.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 26.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 29.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 34.jpg",
+        "Wow Magazine by Nicu Pisari/Finals/IMG 41.jpg"
+      ],
+      "backdrop": {
+        "wide": 1,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "comme-dhabitude",
+      "publication": "Personal work",
+      "title": "Comme d’habitude",
+      "category": "Personal",
+      "year": 2021,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Personal Project \"Comme d'habitude\"/336bfd3d-2d4b-4235-86cb-d491179619ac.jpg",
+        "Personal Project \"Comme d'habitude\"/Look 2_1.jpg",
+        "Personal Project \"Comme d'habitude\"/Look 2_3.jpg",
+        "Personal Project \"Comme d'habitude\"/Look 3_3.jpg",
+        "Personal Project \"Comme d'habitude\"/Look 4_1.jpg",
+        "Personal Project \"Comme d'habitude\"/Look 4_3.jpg",
+        "Personal Project \"Comme d'habitude\"/Look 5_1.jpg",
+        "Personal Project \"Comme d'habitude\"/Look 6_3.jpg",
+        "Personal Project \"Comme d'habitude\"/Look 7_1.jpg",
+        "Personal Project \"Comme d'habitude\"/Look1_1.jpg",
+        "Personal Project \"Comme d'habitude\"/Look1_3.jpg",
+        "Personal Project \"Comme d'habitude\"/contactsheet.jpg"
+      ],
+      "backdrop": {
+        "wide": 3,
+        "tall": 5
+      }
+    },
+    {
+      "slug": "phyto",
+      "publication": "Phyto",
+      "title": "Summer",
+      "category": "Commercial",
+      "year": 2021,
+      "role": "Styling",
+      "credits": [],
+      "films": [
+        "film-1",
+        "film-2"
+      ],
+      "frames": [
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - COLOR - BACKTOSCHOOL.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - 14 JUILLET-1.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - BEACHREADY - 1.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - BEACHREADY - 3.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - FRENCH BRAND - CARROUSSEL - 1 .jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - FRENCH BRAND - CARROUSSEL - 2.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - SPECIFIC CARE - 1.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - 14 JUILLET-2.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - 14 JUILLET-3.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - BEACHREADY - 2.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - SPECIFIC CARE - 2.jpg",
+        "**COMMERCIAL/Phyto/wetransfer_lassocie-phyto-rs-juillet-14-juillet-1-jpg_2021-07-28_1203/LASSOCIE - PHYTO - RS - JUILLET - SPECIFIC CARE - 3.jpg"
+      ],
+      "backdrop": {
+        "wide": 5,
+        "tall": 5
+      }
+    },
+    {
+      "slug": "kanika-ss21",
+      "publication": "Kanika Agarwal",
+      "title": "Spring Summer 2021",
+      "category": "Commercial",
+      "year": 2020,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1091.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1087.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1088.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1089.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1092.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1096.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1098.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1099.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1100.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1101.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1102.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1090.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1095.jpeg",
+        "**COMMERCIAL/Kanika Agarwal SS21/Lookbook/IMG_1097.jpeg"
+      ],
+      "backdrop": {
+        "wide": 4,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "visore-euphoria",
+      "publication": "Visore",
+      "title": "Euphoria",
+      "category": "Editorial",
+      "year": 2020,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Jamie Finnegan"
+        }
+      ],
+      "frames": [
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_01_01.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_05_01.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_05_02.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_06_01.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_06_02.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_07_01.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_07_02.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_02_01.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_02_02.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_03_02.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_04_01.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_08_01.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_08_02.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_03_01.jpg",
+        "Visore/Euphoria for Visore by Jamie Finnegan/VISORE_X_EUPHORIA_LOOK_04_02.jpg"
+      ],
+      "backdrop": {
+        "wide": 2,
+        "tall": 3
+      }
+    },
+    {
+      "slug": "vogue-italia",
+      "publication": "Vogue Italia",
+      "title": "Kanika Agarwal",
+      "category": "Editorial",
+      "year": 2020,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Vogue Italia Digital x Kanika Agarwal/AELC0580.jpeg",
+        "Vogue Italia Digital x Kanika Agarwal/AYKV5876.jpeg",
+        "Vogue Italia Digital x Kanika Agarwal/DCPR9265.jpeg",
+        "Vogue Italia Digital x Kanika Agarwal/GHTQ2662.jpeg",
+        "Vogue Italia Digital x Kanika Agarwal/KLBV9021.jpeg",
+        "Vogue Italia Digital x Kanika Agarwal/LEHI0918.jpeg",
+        "Vogue Italia Digital x Kanika Agarwal/LWJW9526.jpeg",
+        "Vogue Italia Digital x Kanika Agarwal/MPOX7858.jpeg"
+      ],
+      "backdrop": {
+        "wide": 5,
+        "tall": 5
+      }
+    },
+    {
+      "slug": "sicky-influx",
+      "publication": "Sicky Magazine",
+      "title": "Influx",
+      "category": "Editorial",
+      "year": 2020,
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Sicky Magazine \"Influx\"/L1010232.jpg",
+        "Sicky Magazine \"Influx\"/L1010049.jpg",
+        "Sicky Magazine \"Influx\"/L1010052.jpg",
+        "Sicky Magazine \"Influx\"/L1010085.jpg",
+        "Sicky Magazine \"Influx\"/L1010103.jpg",
+        "Sicky Magazine \"Influx\"/L1010167.jpg",
+        "Sicky Magazine \"Influx\"/L1010205.jpg",
+        "Sicky Magazine \"Influx\"/L1010241.jpg",
+        "Sicky Magazine \"Influx\"/L1010253.jpg",
+        "Sicky Magazine \"Influx\"/L1010256.jpg",
+        "Sicky Magazine \"Influx\"/L1010294.jpg",
+        "Sicky Magazine \"Influx\"/L1010332.jpg",
+        "Sicky Magazine \"Influx\"/L1010063.jpg",
+        "Sicky Magazine \"Influx\"/L1010137.jpg",
+        "Sicky Magazine \"Influx\"/L1010169.jpg",
+        "Sicky Magazine \"Influx\"/L1010210.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "rescha-lookbook",
+      "publication": "Rescha",
+      "title": "Lookbook",
+      "category": "Commercial",
+      "year": 2019,
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Pauline Scotto di Cesare"
+        }
+      ],
+      "frames": [
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA20968.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/LOOK 16.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA20973.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21272.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21403.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21540.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21634.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21641.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21728.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22036.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22089.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22206.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22369.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22546.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA20930.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21082.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21148.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21184.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21288.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21331.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21429.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21555.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21657.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21788.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA21955.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22063.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22165.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22308.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22314.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22467.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22475.jpg",
+        "**COMMERCIAL/Rescha Lookbook by Pauline Scotto DiCesare/RESCHA22539.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "visore-night-crawlers",
+      "publication": "Visore",
+      "title": "Night Crawlers",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Eric Sakai"
+        }
+      ],
+      "frames": [
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-03.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-0.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-01.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-02.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-04.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-05.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-06.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-07.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-08.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER-LOOK-09.jpg",
+        "Visore/Night Crawlers for Visore by Eric Sakai/VISORE-X-NIGHT-CRAWLER.jpg"
+      ],
+      "backdrop": {
+        "wide": 10,
+        "tall": 10
+      }
+    },
+    {
+      "slug": "visore-peter-dupont",
+      "publication": "Visore",
+      "title": "Peter Dupont",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Francesco Finizio"
+        }
+      ],
+      "frames": [
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-13.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-4.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-5.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-6.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-7.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-8.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-9.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-10.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-11.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-12.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-14.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-15.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-comingofage-Coverwithourlogo_597ef8cc-4915-4871-9f74-6fc181e1a718.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-COMINGOFAGE01.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-COMINGOFAGE02.jpg",
+        "Visore/Peter Dupont for Visore by Francesco Finizio/VISOREX-COMINGOFAGE03.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 2
+      }
+    },
+    {
+      "slug": "shadowplay-maharani",
+      "publication": "Shadowplay Magazine",
+      "title": "Modern Maharani",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay111.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay100.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay101.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay102.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay103.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay104.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay105.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay106.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay107.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay108.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay109.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay110.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay112.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay113.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay114.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay115.jpg",
+        "Shadowplay Magazine \"Modern Maharani\"/Shadowplay116.jpg"
+      ],
+      "backdrop": {
+        "wide": 13,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "shadowplay-thread",
+      "publication": "Shadowplay Magazine",
+      "title": "The Thread Between Us",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Sacha Alexander"
+        },
+        {
+          "role": "Words",
+          "name": "Thomas Lélu"
+        },
+        {
+          "role": "Models",
+          "name": "Baptiste, Akuch, Ine, Li Silan, Victor"
+        },
+        {
+          "role": "Casting",
+          "name": "Suun Consultancy"
+        },
+        {
+          "role": "Hair",
+          "name": "Michael Bui"
+        },
+        {
+          "role": "Makeup",
+          "name": "Camilla Romagnoli"
+        },
+        {
+          "role": "Set design",
+          "name": "Carol Vasques"
+        },
+        {
+          "role": "Production",
+          "name": "Gabriel Franco"
+        }
+      ],
+      "frames": [
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay100.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay101.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay102.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay104.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay105.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay106.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay107.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay108.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay109.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay110.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay111.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay112.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay113.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay114.jpg",
+        "Shadowplay Magazine \"Thread between us\"/ Images- SP - Web/Shadowplay115.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 1
+      }
+    },
+    {
+      "slug": "sicky-altered",
+      "publication": "Sicky Magazine",
+      "title": "Altered Perception",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Sicky Magazine \"Altered Perception\"/Cfive.jpg",
+        "Sicky Magazine \"Altered Perception\"/Cfour.jpg",
+        "Sicky Magazine \"Altered Perception\"/Cone.jpg",
+        "Sicky Magazine \"Altered Perception\"/Csix.jpg",
+        "Sicky Magazine \"Altered Perception\"/Cthree.jpg",
+        "Sicky Magazine \"Altered Perception\"/Ctwo.jpg"
+      ],
+      "backdrop": {
+        "wide": 3,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "nataal",
+      "publication": "Nataal",
+      "title": "Nataal",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Nataal Magazine/YT_010_0162_edit.jpg",
+        "Nataal Magazine/YT_020_0331_edit.jpg",
+        "Nataal Magazine/YT_030_0746_edit.jpg",
+        "Nataal Magazine/YT_050_0554_edit.jpg",
+        "Nataal Magazine/YT_060_0667_edit.jpg"
+      ],
+      "backdrop": {
+        "wide": 2,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "flanelle",
+      "publication": "Flanelle Magazine",
+      "title": "Flanelle",
+      "category": "Editorial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Flanelle Magazine/2.tif",
+        "Flanelle Magazine/4.tif",
+        "Flanelle Magazine/5.tif",
+        "Flanelle Magazine/6.tif",
+        "Flanelle Magazine/6ce877bf-ffb3-4e94-bc6e-b8a654282217_1200x1200_tiff.jpg",
+        "Flanelle Magazine/8.tif",
+        "Flanelle Magazine/9.tif",
+        "Flanelle Magazine/10.tif",
+        "Flanelle Magazine/11.tif",
+        "Flanelle Magazine/13.tif",
+        "Flanelle Magazine/14.tif"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "aston-martin",
+      "publication": "Aston Martin × Girard-Perregaux",
+      "title": "Campaign",
+      "category": "Commercial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Aston Martin x Girard Perregaux/338756432_238938651861542_87159964395166061_n.jpg",
+        "**COMMERCIAL/Aston Martin x Girard Perregaux/338433025_733639651835883_3997584594252343164_n.jpg",
+        "**COMMERCIAL/Aston Martin x Girard Perregaux/338614425_1145499772813575_4790354801372358841_n.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "coperni-disney",
+      "publication": "Coperni × Disney",
+      "title": "Campaign",
+      "category": "Commercial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Coperni x Disney/2504540-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504542-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504543-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504545-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504546-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504547-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504549-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504551-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504541-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504544-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504548-800w.jpg",
+        "**COMMERCIAL/Coperni x Disney/2504550-800w.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "tim-ryan",
+      "publication": "Tim Ryan",
+      "title": "Knitwear",
+      "category": "Commercial",
+      "role": "Styling",
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Floor Reitsma"
+        }
+      ],
+      "frames": [
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/fave6.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/000094500036.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/000094510034.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/000094520011.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/000094520012.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/000094520031.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/000094520034.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/fave2.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/fave4.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/fave5.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/fave7.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/000094520016.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/000094520023.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/fave1.jpg",
+        "**COMMERCIAL/Tim Ryan Knitwear by Floor Reitsma/faves/fave3.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "rescha-amalie",
+      "publication": "Rescha × Amalie Maison d’Art",
+      "title": "Campaign",
+      "category": "Commercial",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "**COMMERCIAL/Rescha x Amalie Maison D'Art/INSTA/RESCHA_insta18.jpg",
+        "**COMMERCIAL/Rescha x Amalie Maison D'Art/INSTA/RESCHA_insta3.jpg",
+        "**COMMERCIAL/Rescha x Amalie Maison D'Art/INSTA/RESCHA_insta6.jpg",
+        "**COMMERCIAL/Rescha x Amalie Maison D'Art/INSTA/RESCHA_insta14.jpg",
+        "**COMMERCIAL/Rescha x Amalie Maison D'Art/INSTA/RESCHA_insta20.jpg",
+        "**COMMERCIAL/Rescha x Amalie Maison D'Art/INSTA/RESCHA_insta7.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    },
+    {
+      "slug": "swati-eck",
+      "publication": "Personal work",
+      "title": "Swati Eck",
+      "category": "Personal",
+      "role": "Styling",
+      "credits": [],
+      "frames": [
+        "Personal Project x Swati Eck/PHOTO-2024-11-07-13-34-37.jpg",
+        "Personal Project x Swati Eck/PHOTO-2024-11-07-13-34-38.jpg",
+        "Personal Project x Swati Eck/PHOTO-2024-11-07-13-34-41.jpg"
+      ],
+      "backdrop": {
+        "wide": 0,
+        "tall": 0
+      }
+    }
+  ]
+}

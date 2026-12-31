@@ -1,26 +1,318 @@
 @import "tailwindcss";
 
+@theme {
+  --color-paper: #ffffff;
+  --color-ink: #212121;
+  --color-muted: #767676;
+  --font-sans: var(--font-fira), "Helvetica Neue", Arial, sans-serif;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-glide: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bar: 2.75rem;
+  --edge: 0.75rem;
+  --gap: 0.5rem;
+  --cols: 3;
+  color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@media (min-width: 48rem) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --edge: 1.125rem;
+    --gap: 0.625rem;
+    --cols: 5;
   }
 }
 
+@media (min-width: 64rem) {
+  :root {
+    --cols: 8;
+  }
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  scrollbar-color: var(--color-ink) var(--color-paper);
+  scrollbar-width: thin;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  font-feature-settings: "kern", "liga", "lnum", "tnum";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (min-width: 48rem) {
+  body {
+    font-size: 0.6875rem;
+  }
+}
+
+@media (min-width: 110rem) {
+  body {
+    font-size: 0.75rem;
+  }
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 1px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.link {
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+  transition: text-decoration-color 200ms var(--ease-out-expo);
+}
+
+.link[aria-current="page"],
+.link[aria-pressed="true"] {
+  text-decoration-color: currentColor;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .link:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+a,
+button {
+  touch-action: manipulation;
+}
+
+button {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@utility px-safe {
+  padding-left: max(var(--edge), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--edge), env(safe-area-inset-right, 0px));
+}
+
+.grid-8 {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  column-gap: var(--gap);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.project {
+  display: contents;
+}
+
+.cell {
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+}
+
+@media (max-width: 47.999rem) {
+  .title-cell {
+    grid-column: 1 / -1;
+    aspect-ratio: auto;
+    padding-top: 1.5rem;
+  }
+
+  .project:first-child .title-cell {
+    padding-top: 0.75rem;
+  }
+
+  .title-cell > :last-child {
+    padding-bottom: 0;
+  }
+}
+
+.gallery img {
+  transition: opacity 280ms var(--ease-out-quart);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .gallery:has(.project:hover) .project:not(:hover) img {
+    opacity: 0.22;
+  }
+}
+
+.story-grid img {
+  transition: opacity 280ms var(--ease-out-quart);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .story-grid:has(button:hover) button:not(:hover) img {
+    opacity: 0.22;
+  }
+}
+
+.index-names a {
+  transition: opacity 220ms var(--ease-out-quart);
+}
+
+.index-names[data-active] a:not([data-shown]) {
+  opacity: 0.12;
+}
+
+.index-backdrop-layers {
+  transition: opacity 320ms var(--ease-out-quart);
+}
+
+.index-backdrop-layers:not([data-visible]) {
+  opacity: 0;
+}
+
+.index-backdrop-incoming {
+  animation: fade-in 280ms var(--ease-out-quart) both;
+}
+
+html[data-filter="Cover"] [data-category]:not([data-category="Cover"]),
+html[data-filter="Editorial"] [data-category]:not([data-category="Editorial"]),
+html[data-filter="Commercial"] [data-category]:not([data-category="Commercial"]),
+html[data-filter="Personal"] [data-category]:not([data-category="Personal"]) {
+  display: none;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+  animation-timing-function: var(--ease-out-quart);
+}
+
+::view-transition-group(.frame-morph) {
+  animation-duration: 520ms;
+  animation-timing-function: var(--ease-glide);
+}
+
+::view-transition-old(.frame-morph),
+::view-transition-new(.frame-morph) {
+  height: 100%;
+  object-fit: cover;
+  animation-duration: 260ms;
+  animation-timing-function: var(--ease-out-quart);
+}
+
+::view-transition-old(.page-fade) {
+  animation: 150ms var(--ease-out-quart) both fade-out;
+}
+
+::view-transition-new(.page-fade) {
+  animation: 300ms var(--ease-out-quart) 150ms both fade-in;
+}
+
+::view-transition-old(.frame-swap) {
+  animation: 100ms var(--ease-out-quart) both fade-out;
+}
+
+::view-transition-new(.frame-swap) {
+  animation: 220ms var(--ease-out-quart) 100ms both fade-in;
+}
+
+.preloader {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 760ms var(--ease-glide) 160ms;
+}
+
+.preloader[data-leaving] {
+  clip-path: inset(0 0 100% 0);
+}
+
+.preloader > * {
+  transition: opacity 200ms var(--ease-out-quart);
+}
+
+.preloader[data-leaving] > * {
+  opacity: 0;
+}
+
+.preloader-mark {
+  animation: mark-in 900ms var(--ease-glide) both;
+}
+
+html[data-preloaded] .preloader {
+  display: none;
+}
+
+html:not([data-preloaded]):has(.preloader:not([data-leaving])) {
+  overflow: hidden;
+}
+
+@keyframes mark-in {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  .index-backdrop-incoming,
+  .preloader-mark {
+    animation: none !important;
+  }
+
+  .preloader,
+  .preloader > * {
+    transition: none;
+  }
+
+  .index-backdrop-layers,
+  .gallery img,
+  .story-grid img,
+  .story-grid img {
+  transition: opacity 280ms var(--ease-out-quart);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .story-grid:has(button:hover) button:not(:hover) img {
+    opacity: 0.22;
+  }
+}
+
+.index-names a {
+    transition: none;
+  }
+}
+
+.caps {
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
