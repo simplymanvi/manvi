@@ -40,12 +40,13 @@ export function StoryList({ rows }: { rows: Row[] }) {
               />
             </picture>
           ))}
+          <div className="absolute inset-0 bg-ink/40" />
         </div>
       </div>
       <ul
         onPointerLeave={(event) => event.pointerType === "mouse" && show(null)}
         data-active={active ? "" : undefined}
-        className="index-names relative columns-2 gap-x-(--gap) text-white mix-blend-difference md:columns-4 lg:columns-8"
+        className="index-names relative columns-2 gap-x-(--gap) text-white mix-blend-difference data-active:mix-blend-normal md:columns-4 lg:columns-8"
       >
         {rows.map((row) => (
           <li key={row.slug} data-slug={row.slug} data-category={row.category} className="break-inside-avoid">
