@@ -28,7 +28,7 @@ export default function NotFound() {
           />
         </picture>
       </div>
-      <main className="flex min-h-svh flex-col justify-between px-safe pt-[calc(var(--bar)+0.75rem)] pb-[max(var(--edge),env(safe-area-inset-bottom))] text-white mix-blend-difference md:pt-(--bar)">
+      <main className="flex flex-1 flex-col justify-between px-safe pt-[calc(var(--bar)+0.75rem)] pb-[max(var(--edge),env(safe-area-inset-bottom))] text-white mix-blend-difference md:pt-(--bar)">
         <div>
           <h1 className="caps">Page not found</h1>
           <p className="opacity-60">This address leads nowhere. The story may have moved.</p>
