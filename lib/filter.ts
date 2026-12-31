@@ -10,10 +10,24 @@ export const filters: { label: string; value: Filter }[] = [
   { label: "Personal", value: "Personal" },
 ];
 
+const listeners = new Set<() => void>();
+
 export function applyFilter(value: Filter) {
   document.documentElement.dataset.filter = value;
+  listeners.forEach((listener) => listener());
 }
 
 export function currentFilter(): Filter {
   return (document.documentElement.dataset.filter as Filter | undefined) ?? "All";
+}
+
+export function serverFilter(): Filter {
+  return "All";
+}
+
+export function subscribeFilter(listener: () => void) {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
 }

@@ -2,10 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { FilterList } from "@/app/components/filter-list";
 import { Wordmark } from "@/app/components/wordmark";
-import { useMountEffect } from "@/hooks/useMountEffect";
-import { applyFilter, currentFilter, filters, type Filter } from "@/lib/filter";
 
 const pages = [
   { href: "/", label: "Images", matches: (path: string) => path === "/" },
@@ -15,15 +13,7 @@ const pages = [
 
 export function Bar() {
   const pathname = usePathname();
-  const [filter, setFilter] = useState<Filter>("All");
   const showsFilters = pathname === "/" || pathname === "/work" || pathname === "/work/";
-
-  useMountEffect(() => setFilter(currentFilter()));
-
-  function choose(value: Filter) {
-    applyFilter(value);
-    setFilter(value);
-  }
 
   return (
     <nav
@@ -34,21 +24,11 @@ export function Bar() {
         <Link href="/" aria-label="Manvi Bhatnagar, images" className="col-span-1 block w-fit py-3 lg:col-span-2">
           <Wordmark script="latin" className="h-[0.8rem] w-auto md:h-[0.85rem]" />
         </Link>
-        <ul className="hidden gap-x-3 md:col-span-3 md:col-start-2 md:flex lg:col-span-4 lg:col-start-3">
-          {showsFilters &&
-            filters.map((entry) => (
-              <li key={entry.value}>
-                <button
-                  type="button"
-                  onClick={() => choose(entry.value)}
-                  aria-pressed={entry.value === filter}
-                  className="link py-3 text-left"
-                >
-                  {entry.label}
-                </button>
-              </li>
-            ))}
-        </ul>
+        {showsFilters ? (
+          <FilterList className="hidden gap-x-3 md:col-span-3 md:col-start-2 md:flex lg:col-span-4 lg:col-start-3" />
+        ) : (
+          <span className="hidden md:col-span-3 md:col-start-2 md:block lg:col-span-4 lg:col-start-3" />
+        )}
         <ul className="col-span-2 col-start-2 flex justify-end gap-x-3 md:col-span-1 md:col-start-5 lg:col-span-2 lg:col-start-7">
           {pages.map((page) => (
             <li key={page.href}>
