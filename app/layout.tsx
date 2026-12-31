@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Fira_Sans } from "next/font/google";
 import { Bar } from "@/app/components/bar";
 import { Footer } from "@/app/components/footer";
+import { PageFade } from "@/app/components/page-fade";
 import { Preloader } from "@/app/components/preloader";
 import { SmoothScroll } from "@/app/components/smooth-scroll";
 import { siteUrl } from "@/lib/stories";
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <Footer year={new Date().getFullYear()} />
         <Bar />
+        <PageFade />
         <SmoothScroll />
       </body>
     </html>

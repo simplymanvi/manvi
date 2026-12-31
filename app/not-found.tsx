@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ViewTransition } from "react";
 import { getStory } from "@/lib/stories";
 
 export const metadata: Metadata = {
@@ -13,7 +12,7 @@ const { wide, tall } = story.backdrop;
 
 export default function NotFound() {
   return (
-    <ViewTransition enter="page-fade" exit="page-fade" default="none">
+    <>
       <div aria-hidden="true" className="fixed inset-0 -z-10 bg-paper">
         <picture>
           <source media="(orientation: portrait)" srcSet={tall.srcSet} sizes="100vw" />
@@ -46,6 +45,6 @@ export default function NotFound() {
           <span className="block opacity-60">{story.title}</span>
         </Link>
       </main>
-    </ViewTransition>
+    </>
   );
 }

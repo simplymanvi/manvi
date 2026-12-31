@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ViewTransition } from "react";
 import { GalleryFrame } from "@/app/components/gallery-frame";
 import type { Story } from "@/lib/stories";
 
@@ -29,9 +28,7 @@ export function Gallery({ stories }: GalleryProps) {
             <span className="block shrink-0 pt-2 pb-[18%] text-muted">{story.frames.length + story.films.length} images</span>
           </Link>
           {story.frames.slice(0, rhythm[storyPosition % rhythm.length]).map((frame, position) => (
-            <ViewTransition key={frame.id} name={frame.id} share="frame-morph" default="none">
-              <GalleryFrame slug={story.slug} frame={frame} priority={storyPosition < 2 && position < 7} />
-            </ViewTransition>
+            <GalleryFrame key={frame.id} slug={story.slug} frame={frame} priority={storyPosition < 2 && position < 7} />
           ))}
         </div>
       ))}

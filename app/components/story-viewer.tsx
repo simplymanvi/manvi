@@ -38,6 +38,22 @@ function pause(duration: number) {
   return new Promise<void>((resolve) => setTimeout(resolve, duration));
 }
 
+function FrameView({ frame }: { frame: Frame }) {
+  return (
+    <img
+      src={frame.src}
+      srcSet={frame.srcSet}
+      sizes={FRAME_SIZES}
+      alt={frame.alt}
+      width={frame.width}
+      height={frame.height}
+      fetchPriority="high"
+      className="block h-auto max-h-full w-auto max-w-full"
+      style={{ backgroundColor: frame.colour }}
+    />
+  );
+}
+
 function pad(value: number) {
   return String(value).padStart(2, "0");
 }
@@ -49,6 +65,7 @@ export function StoryViewer({ slug, label, frames, films }: StoryViewerProps) {
   ];
   const [current, setCurrent] = useState(() => takeFrame(slug) ?? 0);
   const [view, setView] = useState<"single" | "grid">("single");
+  const [live, setLive] = useState(false);
   const currentRef = useRef(current);
   const viewRef = useRef(view);
   const swipeStart = useRef<number | null>(null);
@@ -120,6 +137,7 @@ export function StoryViewer({ slug, label, frames, films }: StoryViewerProps) {
       setCurrent(fromHash - 1);
     }
     decodeAround(currentRef.current);
+    setLive(true);
     function onKey(event: KeyboardEvent) {
       if (event.target instanceof HTMLElement && event.target.closest("video")) return;
       if (event.key === "Escape" && viewRef.current === "grid") changeView("single");
@@ -203,26 +221,20 @@ export function StoryViewer({ slug, label, frames, films }: StoryViewerProps) {
               className="absolute inset-y-0 right-0 z-10 w-1/2 cursor-e-resize"
               aria-label="Next image"
             />
-            <ViewTransition
-              key={item.frame.id}
-              name={item.frame.id}
-              share="frame-morph"
-              enter="frame-swap"
-              exit="frame-swap"
-              default="none"
-            >
-              <img
-                src={item.frame.src}
-                srcSet={item.frame.srcSet}
-                sizes={FRAME_SIZES}
-                alt={item.frame.alt}
-                width={item.frame.width}
-                height={item.frame.height}
-                fetchPriority="high"
-                className="block h-auto max-h-full w-auto max-w-full"
-                style={{ backgroundColor: item.frame.colour }}
-              />
-            </ViewTransition>
+            {live ? (
+              <ViewTransition
+                key={item.frame.id}
+                name={item.frame.id}
+                share="frame-morph"
+                enter="frame-swap"
+                exit="frame-swap"
+                default="none"
+              >
+                <FrameView frame={item.frame} />
+              </ViewTransition>
+            ) : (
+              <FrameView frame={item.frame} />
+            )}
           </>
         ) : (
           <video

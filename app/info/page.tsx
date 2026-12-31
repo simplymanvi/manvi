@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { ViewTransition } from "react";
 import { Wordmark } from "@/app/components/wordmark";
 import { contact, stories } from "@/lib/stories";
 
@@ -15,7 +14,7 @@ const names = [...new Set(stories.map((story) => story.publication).filter((name
 
 export default function InfoPage() {
   return (
-    <ViewTransition enter="page-fade" exit="page-fade" default="none">
+    <>
       <main className="grid-8 gap-y-12 px-safe pt-(--bar) pb-[calc(var(--edge)*4)]">
         <h1 className="sr-only">Info</h1>
         <div className="col-span-full md:col-span-3 md:col-start-3 lg:col-span-4 lg:col-start-3">
@@ -58,6 +57,6 @@ export default function InfoPage() {
           <p className="mt-2 max-w-[60ch]">{names.join(", ")}</p>
         </section>
       </main>
-    </ViewTransition>
+    </>
   );
 }

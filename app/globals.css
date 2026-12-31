@@ -217,14 +217,6 @@ html[data-filter="Personal"] [data-category]:not([data-category="Personal"]) {
   animation-timing-function: var(--ease-out-quart);
 }
 
-::view-transition-old(.page-fade) {
-  animation: 150ms var(--ease-out-quart) both fade-out;
-}
-
-::view-transition-new(.page-fade) {
-  animation: 300ms var(--ease-out-quart) 150ms both fade-in;
-}
-
 ::view-transition-old(.frame-swap) {
   animation: 100ms var(--ease-out-quart) both fade-out;
 }
@@ -268,6 +260,15 @@ html:not([data-preloaded]):has(.preloader:not([data-leaving])) {
   }
 }
 
+body > :not(nav, script, noscript, .preloader) {
+  animation: fade-in 300ms var(--ease-out-quart) both;
+}
+
+html[data-leaving] body > :not(nav, script, noscript, .preloader) {
+  animation: fade-out 150ms var(--ease-out-quart) both;
+  pointer-events: none;
+}
+
 @keyframes fade-out {
   to {
     opacity: 0;
@@ -285,7 +286,8 @@ html:not([data-preloaded]):has(.preloader:not([data-leaving])) {
   ::view-transition-old(*),
   ::view-transition-new(*),
   .index-backdrop-incoming,
-  .preloader-mark {
+  .preloader-mark,
+  body > * {
     animation: none !important;
   }
 

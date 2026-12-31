@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ViewTransition } from "react";
 import { StoryFrames } from "@/app/components/story-frames";
 import { StoryViewer } from "@/app/components/story-viewer";
 import { filmSources, getStory, neighbours, stories, storyLabel } from "@/lib/stories";
@@ -42,7 +41,7 @@ export default async function StoryPage({ params }: PageProps<"/work/[slug]">) {
   ];
 
   return (
-    <ViewTransition enter="page-fade" exit="page-fade" default="none">
+    <>
       <main className="grid-8 gap-y-10 px-safe pt-(--bar) pb-[calc(var(--edge)*3)] md:h-dvh md:pb-(--edge)">
         <header className="col-span-full flex flex-col md:col-span-2 md:h-full">
           <h1>
@@ -71,6 +70,6 @@ export default async function StoryPage({ params }: PageProps<"/work/[slug]">) {
 
         <StoryFrames label={label} frames={story.frames} films={films} />
       </main>
-    </ViewTransition>
+    </>
   );
 }
