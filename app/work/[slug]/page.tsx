@@ -56,12 +56,7 @@ export default async function StoryPage({ params }: PageProps<"/work/[slug]">) {
               </div>
             ))}
           </dl>
-          <p className="mt-8 text-muted">
-            Next story{" "}
-            <Link href={`/work/${next.slug}`} className="link text-ink">
-              {storyLabel(next.publication, next.title)}
-            </Link>
-          </p>
+          <NextStory href={`/work/${next.slug}`} label={storyLabel(next.publication, next.title)} className="mt-8 hidden md:block" />
         </header>
 
         <section aria-label={label} className="col-span-full hidden min-h-0 md:col-span-3 md:col-start-3 md:block lg:col-span-6 lg:col-start-3">
@@ -69,7 +64,20 @@ export default async function StoryPage({ params }: PageProps<"/work/[slug]">) {
         </section>
 
         <StoryFrames label={label} frames={story.frames} films={films} />
+
+        <NextStory href={`/work/${next.slug}`} label={storyLabel(next.publication, next.title)} className="col-span-full md:hidden" />
       </main>
     </>
+  );
+}
+
+function NextStory({ href, label, className }: { href: string; label: string; className: string }) {
+  return (
+    <p className={`text-muted ${className}`}>
+      Next story{" "}
+      <Link href={href} className="link text-ink">
+        {label}
+      </Link>
+    </p>
   );
 }
