@@ -45,7 +45,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={fira.variable} suppressHydrationWarning>
+    <html lang="en" className={fira.variable} style={{ viewTransitionName: "root" }} suppressHydrationWarning>
       <body className="flex min-h-dvh flex-col">
         <script
           dangerouslySetInnerHTML={{

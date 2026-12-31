@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
-import { useMountEffect } from "@/hooks/useMountEffect";
+import { useState } from "react";
 import type { Category, Frame } from "@/lib/stories";
 
 export type Row = {
@@ -22,23 +21,6 @@ export function StoryList({ rows }: { rows: Row[] }) {
     if (row) setLayers((current) => nextLayers(current, row, active !== null));
     setActive(row);
   }
-  const listRef = useRef<HTMLUListElement>(null);
-
-  useMountEffect(() => {
-    const list = listRef.current;
-    if (!list || window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const centred = entries.find((entry) => entry.isIntersecting);
-        if (!centred) return;
-        const slug = (centred.target as HTMLElement).dataset.slug;
-        show(rows.find((row) => row.slug === slug) ?? null);
-      },
-      { rootMargin: "-50% 0px -50% 0px" },
-    );
-    list.querySelectorAll("li").forEach((item) => observer.observe(item));
-    return () => observer.disconnect();
-  });
 
   return (
     <>
@@ -61,7 +43,6 @@ export function StoryList({ rows }: { rows: Row[] }) {
         </div>
       </div>
       <ul
-        ref={listRef}
         onPointerLeave={(event) => event.pointerType === "mouse" && show(null)}
         data-active={active ? "" : undefined}
         className="index-names relative columns-2 gap-x-(--gap) text-white mix-blend-difference md:columns-4 lg:columns-8"
@@ -71,7 +52,7 @@ export function StoryList({ rows }: { rows: Row[] }) {
             <Link
               href={`/work/${row.slug}`}
               onPointerEnter={(event) => event.pointerType === "mouse" && show(row)}
-              onFocus={() => show(row)}
+              onFocus={() => canHover() && show(row)}
               data-shown={active?.slug === row.slug ? "" : undefined}
               className="block w-fit pb-2.5"
             >
@@ -90,4 +71,8 @@ function nextLayers(current: Row[], row: Row, alreadyShowing: boolean) {
   if (!alreadyShowing || !top) return [row];
   if (top.slug === row.slug) return current;
   return [top, row];
+}
+
+function canHover() {
+  return window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 }
